@@ -14,7 +14,7 @@
 		"@markdoc/markdoc": "^0.5.4",
 		"@markdoc/next.js": "^0.5.0",
 		"@vscode/codicons": "^0.0.44",
-		"next": "^16.1.5",
+		"next": "^15.5.21",
 		"posthog-js": "^1.335.3",
 		"prismjs": "^1.30.0",
 		"react": "^19.2.4",
@@ -26,9 +26,9 @@
 		"@types/react": "^19.2.9",
 		"@types/react-dom": "^19.2.3",
 		"autoprefixer": "^10.4.23",
-		"postcss": "^8.5.6",
+		"postcss": "^8.5.18",
 		"tailwindcss": "^4.1.18",
 		"typescript": "^5.9.3",
-		"vitest": "^3.2.3"
+		"vitest": "^3.2.6"
 	}
 }
